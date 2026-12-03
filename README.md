@@ -13,6 +13,8 @@
   <a href="https://bundlephobia.com/result?p=ahize"><img src="https://img.shields.io/bundlephobia/minzip/ahize?style=flat&colorA=18181B&colorB=F0DB4F" alt="bundle size"></a>
   <a href="https://github.com/productdevbook/ahize/blob/main/LICENSE"><img src="https://img.shields.io/github/license/productdevbook/ahize?style=flat&colorA=18181B&colorB=F0DB4F" alt="license"></a>
   <a href="https://github.com/sponsors/productdevbook"><img src="https://img.shields.io/github/sponsors/productdevbook?style=flat&colorA=18181B&colorB=F0DB4F&label=sponsors" alt="sponsors"></a>
+  <br><br>
+  <a href="https://namespace.so/github-actions/?utm_source=oss&utm_campaign=productdevbook_ahize"><img alt="CI powered by Namespace" src="https://namespace.so/oss/badge.svg" height="28" /></a>
 </p>
 
 ## Why
@@ -446,8 +448,6 @@ identify/track/show/hide/setLocale and watch the event log.
 If `ahize` saves you a few hours of live-chat integration pain, consider
 [sponsoring on GitHub](https://github.com/sponsors/productdevbook) so
 work on the next provider + framework adapter keeps going.
-
-<a href="https://namespace.so/github-actions/?utm_source=oss&utm_campaign=productdevbook_ahize"><img alt="CI powered by Namespace" src="https://namespace.so/oss/badge.svg" height="28" /></a>
 
 ## Contributing
 

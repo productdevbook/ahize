@@ -447,6 +447,8 @@ If `ahize` saves you a few hours of live-chat integration pain, consider
 [sponsoring on GitHub](https://github.com/sponsors/productdevbook) so
 work on the next provider + framework adapter keeps going.
 
+<a href="https://namespace.so/github-actions/?utm_source=oss&utm_campaign=productdevbook_ahize"><img alt="CI powered by Namespace" src="https://namespace.so/oss/badge.svg" height="28" /></a>
+
 ## Contributing
 
 Issues and PRs welcome at
